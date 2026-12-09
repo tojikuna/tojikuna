@@ -34,3 +34,5 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
     </tr>
   </thead>
 </table>
+
+${\color{#ECAFAC}ꘓˆ𓈒ᴗ͈ ᴗ͈ˆ𑇒}$
