@@ -35,4 +35,4 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
   </thead>
 </table>
 
-<a href="https://rentry.co/keo"><img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-73747e801f0cf652.webp" alt="Pen"  width="320"></a>
+<a href="https://rentry.co/keo"><img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-73747e801f0cf652.webp" alt="Pen"  width="360"></a>
