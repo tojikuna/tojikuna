@@ -26,7 +26,7 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
   <thead>
     <tr>
       <th rowspan="2"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173048.png" alt="Pen"  height="210"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173054.png" alt="Pen" height="210"> </th>
-      <th> ε𓈒˚ <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209175117.png" alt="Pen" height="23">
+      <th> ε 𓈒˚   <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209175117.png" alt="Pen" height="23">
 </th>
     </tr>
     <tr>
