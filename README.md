@@ -36,3 +36,17 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 </table>
 
 <a href="https://rentry.co/keo"><img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-73747e801f0cf652.webp" alt="Pen"  width="313"></a>
+
+<table>
+<tr>
+<td style="vertical-align: top;">
+  <details> <summary>yo</summary> ok </details>
+</td>
+
+<td style="vertical-align: top;">
+  <div class="message">
+ <details> <summary>yo</summary> ok</details>
+  </div>
+</td>
+</tr>
+</table>
