@@ -25,11 +25,11 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 <table>
   <thead>
     <tr>
-      <th rowspan="2"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209163409.png" alt="Pen"  height="250"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209163400.png" alt="Pen" height="250"> </th>
+      <th rowspan="2"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209163409.png" alt="Pen"  height="210"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209163400.png" alt="Pen" height="210"> </th>
       <th>hi</th>
     </tr>
     <tr>
-      <th> <img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-858544485b6f3061.webp" alt="Pen" height="210"></th>
+      <th> <img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-858544485b6f3061.webp" alt="Pen" width="215" height="180"></th>
     </tr>
   </thead>
 </table>
