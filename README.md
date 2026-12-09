@@ -26,7 +26,7 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
   <thead>
     <tr>
       <th rowspan="2"> <a href="https://rentry.co/x2"><img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173048.png" alt="Pen"  height="210"></a> <a href="https://vgen.co/ikkeos"><img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173054.png" alt="Pen" height="210"></a> </th>
-      <th> ${\color{#85862D}ε 𓈒}$˚   <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209175117.png" alt="Pen" height="23">
+      <th> <ruby>⠀ ${\color{#85862D}ε 𓈒}$˚ <rt>︶ ⠀ </rt></ruby>   <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209175117.png" alt="Pen" height="23">
       ֔１❼ ⠀  ${\color{C3B782}eng}$ fil </th>
     </tr>
     <tr>
