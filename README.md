@@ -25,15 +25,12 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 <table>
   <thead>
     <tr>
-      <th rowspan="2"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173048.png" alt="Pen"  height="210"> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173054.png" alt="Pen" height="210"> </th>
+      <th rowspan="2"> <a href="https://rentry.co/x2"><img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173048.png" alt="Pen"  height="210"></a> <a href="https://vgen.co/ikkeos"><img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173054.png" alt="Pen" height="210"></a> </th>
       <th> ε 𓈒˚   <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209175117.png" alt="Pen" height="23">
-    ֔１𝟟</th>
+    ֔１  </th>
     </tr>
     <tr>
       <th> <img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-858544485b6f3061.webp" alt="Pen" width="205" height="170"></th>
     </tr>
   </thead>
 </table>
-
-
-
