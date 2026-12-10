@@ -22,6 +22,7 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 </tr>
 </table>
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&size=17&duration=3000&pause=700&color=85862D&center=true&width=193&height=27&lines=it+eats+your+prey+alive+%2C;yet+you're+still+deprived)](https://git.io/typing-svg)
 <table>
   <thead>
     <tr>
