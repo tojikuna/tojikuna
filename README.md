@@ -45,7 +45,8 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 
 <td style="vertical-align: top;">
   <div class="message">
- <details> <summary>yo</summary> ok</details>
+ <details> <summary>✿⠳⣄⣀⣠⠞</summary> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261210081850.png" alt="Pen"  height="110">
+ </details>
   </div>
 </td>
 </tr>
