@@ -27,7 +27,7 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
     <tr>
       <th rowspan="2"> <a href="https://rentry.co/x2"><img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173048.png" alt="Pen"  height="210"></a> <a href="https://vgen.co/ikkeos"><img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled167_20261209173054.png" alt="Pen" height="210"></a> </th>
       <th> <ruby> ${\color{#85862D}ഒ 𓈒}$˚ <rt>⌣︵ ⠀ </rt></ruby>     <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261209175117.png" alt="Pen" height="23">
-     ֔１7 ⠀  <ruby>${\color{#C3B782}eng}$ ╱ fil  <rt> ${\color{#ffffff}།  ჻჻჻჻჻}$⠀⠀⠀⠀ </rt> </th>
+     ֔１7 ⠀  <ruby>${\color{#C3B782}eng}$ ╱ fin  <rt> ${\color{#ffffff}།  ჻჻჻჻჻}$⠀⠀⠀⠀ </rt> </th>
     </tr>
     <tr>
       <th> <img src="https://file.garden/aZrbmlKh3wfTGmpv/ezgif-858544485b6f3061.webp" alt="Pen" width="205" height="170"></th>
@@ -45,7 +45,7 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 
 <td style="vertical-align: top;">
   <div class="message">
- <details> <summary>✿⠳⣄⣀⣠</summary> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261210081850.png" alt="Pen"  height="115">
+ <details> <summary>✿⠳⣄⣀⣠</summary> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261210081850.png" alt="Pen"  height="118">
  </details>
   </div>
 </td>
