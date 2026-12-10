@@ -46,7 +46,7 @@ All   we   need   is ⠀ somebody ⠀ to   lean   on
 <td style="vertical-align: top;">
   <div class="message">
  <details> <summary>✿⠳⣄⣀⣠</summary> ⠀ <br> <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261210081850.png" alt="Pen"  height="118"> <br>
-   <sub> ${\color{#C3B782}ـــــــــﮩ٨ـ}$ </sub> <br>
+   <ruby></ruby><sub> ${\color{#C3B782}ـــــــﮩ٨ـــــــﮩ٨}$ </sub><rt>⠀⠀꒰꧞ ˃ ⌔ ˂ ིྀ꒱⠀⠀</rt> <br>
    ⠀ <br>
 <img src="https://file.garden/aZrbmlKh3wfTGmpv/Untitled166_20261210092301.png" alt="Pen" width="65"> <br>
 ⠀ <br>
